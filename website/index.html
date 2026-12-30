@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Nginx Docker Deployment</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 750px;
+            width: 100%;
+            text-align: center;
+            background: #1d293b;
+            padding: 50px 30px;
+            border-radius: 16px;
+            border: 1px solid #334155;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        p {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #064e3b;
+            color: #6ee7b7;
+            padding: 10px 18px;
+            border-radius: 25px;
+            margin-bottom: 30px;
+        }
+
+        .details {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            line-height: 2;
+        }
+
+        .details strong {
+            color: #38bdf8;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Custom Nginx Docker Deployment</h1>
+
+        <div class="badge">● Deployment Successful</div>
+
+        <p>
+            Welcome! This website is served using a custom Nginx
+            Docker image deployed with Docker Compose and a
+            volume bind mount.
+        </p>
+
+        <div class="details">
+            <p><strong>Web Server:</strong> Nginx</p>
+            <p><strong>Container Platform:</strong> Docker</p>
+            <p><strong>Orchestration:</strong> Docker Compose</p>
+            <p><strong>Storage:</strong> Volume Bind Mount</p>
+            <p><strong>Mount Location:</strong> /var/opt/nginx</p>
+            <p><strong>Cloud Platform:</strong> AWS EC2</p>
+        </div>
+
+        <footer>
+            Docker Assessment Project | Built by Arun AR
+        </footer>
+    </div>
+</body>
+</html>
